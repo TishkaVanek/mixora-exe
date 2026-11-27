@@ -17,7 +17,7 @@ function createWindow() {
     }
   });
 
-  win.loadURL('https://onrender.com');
+  win.loadURL('https://mixora-server.onrender.com/');
 }
 
 app.whenReady().then(createWindow);
